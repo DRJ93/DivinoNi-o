@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Textil Divino Niño</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 2L12 7H17L13 10.5L14.5 16L10 13L5.5 16L7 10.5L3 7H8L10 2Z" fill="#1a2744" opacity="0.15" />
+        <path d="M10 2L12 7H17L13 10.5L14.5 16L10 13L5.5 16L7 10.5L3 7H8L10 2Z" stroke="#1a2744" stroke-width="1.2"
+          fill="none" />
+      </svg>
+      <div class="logo-text">
+        <span>textil</span>
+        <span>divino niño</span>
+      </div>
+    </div>
+
+  
+        <a href="#" class="nav-remate">
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          REMATE
+        </a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-deco">
+      <svg viewBox="0 0 1200 380" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <circle cx="900" cy="60" r="80" fill="rgba(255,255,255,0.3)" />
+        <circle cx="1100" cy="200" r="50" fill="rgba(255,255,255,0.2)" />
+        <polygon points="200,30 210,60 230,60 215,78 222,105 200,90 178,105 185,78 170,60 190,60" fill="none"
+          stroke="rgba(26,39,68,0.12)" stroke-width="1.5" />
+        <polygon points="750,280 758,304 778,304 762,318 768,342 750,328 732,342 738,318 722,304 742,304" fill="none"
+          stroke="rgba(26,39,68,0.08)" stroke-width="1.5" />
+        <polygon points="1050,100 1056,118 1074,118 1060,130 1066,148 1050,138 1034,148 1040,130 1026,118 1044,118"
+          fill="rgba(26,39,68,0.06)" stroke="rgba(26,39,68,0.1)" stroke-width="1.2" />
+        <circle cx="600" cy="320" r="120" fill="rgba(255,255,255,0.25)" />
+        <circle cx="150" cy="300" r="60" fill="rgba(255,255,255,0.2)" />
+        <path d="M 80 150 Q 200 80 280 160 Q 200 200 80 150 Z" fill="rgba(255,255,255,0.15)" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <h1>Uniformes<br>que nos unen</h1>
+      <p>Calidad, comodidad y estilo para cada etapa escolar.</p>
+      <button class="btn-primary">
+        <svg viewBox="0 0 24 24">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+        </svg>
+        <a href="#Uniformes">Ver catálogos</a>
+      </button>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-placeholder">
+        <svg viewBox="0 0 80 80">
+          <circle cx="30" cy="18" r="10" stroke-width="1.5" />
+          <path d="M10 50 Q 20 35 30 35 Q 40 35 50 50 L 50 70 L 10 70 Z" />
+          <circle cx="56" cy="20" r="10" stroke-width="1.5" />
+          <path d="M36 52 Q 46 37 56 37 Q 66 37 76 52 L 76 72 L 36 72 Z" />
+        </svg>
+        <img src="/src/3056a4e0-ae74-486e-a39a-5a317ef3a844.png" alt="divino-niño" >
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <div class="filter-group">
+      <label>Elegí tu colegio</label>
+      <select class="filter-select" id="filtro">
+        <option value="Todos-los-colegios" selected>Todos los colegios</option>
+        <option value="otto-arosena">Otto Arosemena Gómez</option>
+        <option value="patria-ecuatoriana">Patria Ecuatoriana</option>
+        <option value="fe-y-alegria">Fe y Alegría</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Elegí tu sección</label>
+      <div class="filter-tabs">
+        <button class="tab-btn active" onclick="setTab(this)" value="Todos-los-colegios">Todos los productos</button>
+        <button class="tab-btn" onclick="setTab(this)" value="diario">Diario</button>
+        <button class="tab-btn" onclick="setTab(this)" value="deportivo">Educación física</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIFORMES DIARIO -->
+  <div id="Uniformes" class="section">
+    <div class="section-title">
+      <div class="section-title-icon">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.57a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.57a2 2 0 0 0-1.34-2.23z" />
+        </svg>
+      </div>
+      <h2>Uniforme de diario</h2>
+    </div>
+
+    <div class="products-grid">
+      <!--*************** Otto arosena ****************-->
+      <div class="product-card otto-arosena">
+        <div class="product-img" >
+          <!--CAMISA POLO- HO0MBRE-->
+          <img src="/src/otto-arosenema-gomez/chomba-basica-arosenema.png" alt="Camisa-polo-hombre" >
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--PANTALON FORMAL HOMBRE -->
+      <div class="product-card otto-arosena">
+        <div class="product-img " >
+          <!--PANTALON FORMAL HO0MBRE-->
+          <img src="/src/otto-arosenema-gomez/pantalon-foral-arosenea.png" alt="Pantalon formmal otto arosena">
+        </div>
+        <div class="product-info">
+          <h3>Pantalon formal Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- CAMISA POLO MUJER -->
+      <div class="product-card otto-arosena ">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/otto-arosenema-gomez/Chomba 1.png" alt="Camisa-polo-MUJER" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--FALDA -->
+      <div class="product-card otto-arosena ">
+        <div class="product-img" >
+          <!--FALDA MUJER AROSENA-->
+          <img src="/src/otto-arosenema-gomez/Poshera.png" alt="falda-arosena" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Falda Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- ************** PATRIA ECUATORIANA *******************-->
+      <!--PANTALON FORMAL HOMBRE -->
+      <div class="product-card patria-ecuatoriana ">
+        <div class="product-img " >
+          <!--PANTALON FORMAL HO0MBRE-->
+          <img src="/src/patria-ecuatoriana/pantalon formal.png" alt="Pantalon formal patria-ecuatoriana" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Pantalon formal Patria Ecuatoriana</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- CAMISA POLO MUJER -->
+      <div class="product-card patria-ecuatoriana">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/patria-ecuatoriana/polo p.png" alt="Camisa-polo-MUJER" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Mujer Patria Ecuatoriana</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--FALDA -->
+      <div class="product-card patria-ecuatoriana ">
+        <div class="product-img" >
+          <!--FALDA MUJER AROSENA-->
+          <img src="/src/patria-ecuatoriana/falda p.png" alt="falda-patria-ecuatoriana" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Falda Patria Ecuatoriana</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- **********Fe y alegria ********************-->
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO- HO0MBRE-->
+          <img src="/src/fe-y-alegria/polo-fe-y-alegria.png" alt="Camisa-polo-hombre-fe-y-alegria" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Hombre Fé y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--PANTALON FORMAL HOMBRE -->
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img ">
+          <!--PANTALON FORMAL HO0MBRE-->
+          <img src="/src/fe-y-alegria/pantalon-formal-fe-y-alegria.png" alt="Pantalon formal fe-y-alegria" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Pantalon formal Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- CAMISA POLO MUJER -->
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/fe-y-alegria/blusa-fe-y-alegria.png" alt="Camisa-polo-MUJER" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Mujer Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/fe-y-alegria/blusa-larga-fe-y-alegria.png" alt="Camisa-polo-MUJER" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa polo Mujer Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--FALDA -->
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--FALDA MUJER fe y alegria-->
+          <img src="/src/fe-y-alegria/falda-fe-y-alegria.png" alt="falda-fe-y-alegria" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Falda Fé y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+        <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/fe-y-alegria/camisa-fe-y-alegria-hombre.png" alt="Camisa-polo-MUJER" width="90" height="110">
+        </div>
+        <div class="product-info">
+          <h3>Camisa Hombre Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/fe-y-alegria/camisa-larga-fe-y-alegria-hobre.png" alt="Camisa-polo-MUJER">
+        </div>
+        <div class="product-info">
+          <h3>Camisa larga Hombre Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- UNIFORMES FÍSICOS + WHATSAPP -->
+  <div class="section section-pe">
+    <div class="section-title">
+      <div class="section-title-icon">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="5" r="1" />
+          <path d="m9 20 3-6 3 6" />
+          <path d="m6 8 6 4 6-4" />
+          <line x1="12" y1="9" x2="12" y2="20" />
+        </svg>
+      </div>
+      <h2>Uniforme de educación física</h2>
+    </div>
+
+    <div class="bottom-row">
+      <!-- Camiseta -->
+      <!--PANTALON deportivo -->
+      <div class="product-card fe-y-alegria">
+        <div class="product-img " >
+          <!--PANTALON deportivo-->
+          <img src="/src/fe-y-alegria/calentador-fe-y-alegria.png" alt="Pantalon ed.fisica fe-y-alegria">
+        </div>
+        <div class="product-info">
+          <h3>Pantalon deportivo Fé Y Alegría</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- CAMISA POLO  -->
+      <div class="product-card fe-y-alegria ">
+        <div class="product-img" >
+          <!--CAMISA POLO-->
+          <img src="/src/fe-y-alegria/camiseta-fe-y-alegria.png" alt="Camisa-polo-MUJER">
+        </div>
+        <div class="product-info">
+          <h3>Camiseta Mujer Fé Y Alegría</h3>
+          <span class="price">Desde: pepe grillo</span>
+        </div>
+      </div>
+
+      <!-- Patria ecuatoriana-->
+      <div class="product-card patria-ecuatoriana">
+        <div class="product-img " >
+          <!--PANTALON DIARIO HOMBRE-->
+          <img src="/src/patria-ecuatoriana/calentador p.png" alt="Pantalon formal patria-ecuatoriana" >
+        </div>
+        <div class="product-info">
+          <h3>Pantalon deportivo Patria Ecuatoriana</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <div class="product-card patria-ecuatoriana ">
+        <div class="product-img" >
+          <!--CAMISA deportivo-->
+          <img src="/src/patria-ecuatoriana/camiseta e.png" alt="Camisa-polo-MUJER" >
+        </div>
+        <div class="product-info">
+          <h3>Camisa deportiva Patria Ecuatoriana</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!--OTTO AROSENA-->
+      <div class="product-card otto-arosena ">
+        <div class="product-img " >
+          <!--PANTALON deportivo img-->
+          <img src="/src/otto-arosenema-gomez/Calentador.png" alt="Pantalon formal patria-ecuatoriana" >
+        </div>
+        <div class="product-info">
+          <h3>Pantalon deportivo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+         <div class="product-card otto-arosena">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/otto-arosenema-gomez/Chomba 2.png" alt="Camisa-polo-MUJER" >
+        </div>
+        <div class="product-info">
+          <h3>Camisa deportivo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+       <div class="product-card otto-arosena ">
+        <div class="product-img " >
+          <!--PANTALON deportivo img-->
+          <img src="/src/otto-arosenema-gomez/calentador-basica-arosenema.png" alt="Pantalon formal patria-ecuatoriana" >
+        </div>
+        <div class="product-info">
+          <h3>Pantalon deportivo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+      </div>
+      <!-- CAMISA POLO MUJER -->
+      <div class="product-card otto-arosena">
+        <div class="product-img" >
+          <!--CAMISA POLO- MUJER-->
+          <img src="/src/otto-arosenema-gomez/camiseta-basica-arosenema.png" alt="Camisa-polo-MUJER" >
+        </div>
+        <div class="product-info">
+          <h3>Camisa deportivo Otto Arosenema</h3>
+          <span class="price">Desde: $12.00</span>
+        </div>
+    </div>
+      
+      </div>
+    </div>
+    <!-- WhatsApp Card -->
+    <div class="whatsapp-card">
+      <div class="wa-header">
+        <div class="wa-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+          </svg>
+        </div>
+        <strong>Consultas por WhatsApp</strong>
+      </div>
+      <p>Escribinos y te ayudamos a concretar tu compra o <br>a encontrar lo que necesitás.</p>
+      <button class="btn-wa">Chatear ahora</button>
+    </div>
+  </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        </svg>
+      </div>
+      <div>
+        <h4>Calidad garantizada</h4>
+        <p>Prendas resistentes y cómodas para el día a día escolar.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+        </svg>
+      </div>
+      <div>
+        <h4>Variedad de tallas</h4>
+        <p>Contamos con tallas para todas las edades.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" />
+        </svg>
+      </div>
+      <div>
+        <h4>Atención personalizada</h4>
+        <p>Estamos para ayudarte en cada paso.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <div>textil</div>
+      <div>divino niño</div>
+    </div>
+    <p>© 2026 Textil Divino Niño. Todos los derechos reservados. Created by DRJ93</p>
+    <div class="social-links">
+      <span>Síguenos</span>
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+        </svg>
+      </div>
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/main.js"></script>
+
+</body>
+
+</html>
